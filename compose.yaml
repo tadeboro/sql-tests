@@ -1,0 +1,11 @@
+services:
+  clickhouse:
+    image: clickhouse/clickhouse-server:25.8
+    environment:
+      - CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT=1
+      - CLICKHOUSE_DB=test_db
+      - CLICKHOUSE_USER=test_user
+      - CLICKHOUSE_PASSWORD=test_password
+    ports:
+      - "8123:8123"
+      - "9000:9000"
